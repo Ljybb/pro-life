@@ -1,0 +1,61 @@
+:root {
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Serif SC', serif;
+  color: #d8e1ff;
+  background:
+    radial-gradient(circle at top, rgba(49, 89, 255, 0.18), transparent 28%),
+    linear-gradient(180deg, #08101e 0%, #090d18 38%, #06070d 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --text-strong: #f5f7ff;
+  --text-main: rgba(219, 227, 255, 0.82);
+  --text-soft: rgba(171, 187, 240, 0.72);
+  --border-color: rgba(157, 180, 255, 0.16);
+  --accent-color: #9ac6ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+dt,
+dd {
+  margin: 0;
+}
+
+::selection {
+  background: rgba(129, 161, 255, 0.3);
+  color: #ffffff;
+}
